@@ -9,8 +9,8 @@
 ## Setup
 
 ```sh
-git clone https://github.com/connect0459/almanac
-cd almanac
+git clone https://github.com/connect0459/almanac-mbt
+cd almanac-mbt
 just setup
 ```
 
