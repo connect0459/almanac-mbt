@@ -15,7 +15,7 @@ version = "0.3.1"
 
 readme = "README.mbt.md"
 
-repository = "https://github.com/connect0459/almanac"
+repository = "https://github.com/connect0459/almanac-mbt"
 
 license = "Apache-2.0"
 

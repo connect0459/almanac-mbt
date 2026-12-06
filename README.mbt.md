@@ -1,7 +1,7 @@
 # almanac
 
-[![CI](https://github.com/connect0459/almanac/actions/workflows/ci.yml/badge.svg)](https://github.com/connect0459/almanac/actions/workflows/ci.yml)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/connect0459/almanac/blob/main/LICENSE)
+[![CI](https://github.com/connect0459/almanac-mbt/actions/workflows/ci.yml/badge.svg)](https://github.com/connect0459/almanac-mbt/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/connect0459/almanac-mbt/blob/main/LICENSE)
 [![docs](https://img.shields.io/badge/docs-mooncakes.io-green)](https://mooncakes.io/docs/connect0459/almanac)
 
 A date and time library for MoonBit: calendar and clock values, durations, IANA time zones, `strftime`-style formatting and parsing, and cron schedules.
@@ -68,8 +68,8 @@ Each public package has a `README.mbt.md` with a key-types overview, usage examp
 
 ## Contributing
 
-See [CONTRIBUTING.md](https://github.com/connect0459/almanac/blob/main/CONTRIBUTING.md).
+See [CONTRIBUTING.md](https://github.com/connect0459/almanac-mbt/blob/main/CONTRIBUTING.md).
 
 ## License
 
-[Apache-2.0](https://github.com/connect0459/almanac/blob/main/LICENSE)
+[Apache-2.0](https://github.com/connect0459/almanac-mbt/blob/main/LICENSE)
