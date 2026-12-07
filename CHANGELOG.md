@@ -27,6 +27,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-07
+
+### Changed
+
+#### Comparison methods (`connect0459/almanac/core`, `connect0459/almanac/tz`)
+
+- **breaking**: `IsoWeek`, `Month`, `NaiveDate`, `NaiveDateTime`, `NaiveTime`, `NaiveWeek`, `TimeDelta` and `DateTime` expose `lt`, `gt`, `le` and `ge` in place of `op_lt`, `op_gt`, `op_le` and `op_ge`, which the current toolchain deprecates; the operators `<`, `>`, `<=` and `>=` behave as before, so only callers that invoke the methods by name, such as `a.op_lt(b)`, must switch to `a.lt(b)` (#126)
+
+### Miscellaneous
+
+- **repo**: rename the repository from `almanac` to `almanac-mbt`, so the suffix states the implementation platform; the module name `connect0459/almanac` and the `@almanac` alias are unchanged, and the repository URL in `moon.mod` and the documentation links now point at the new name (#124)
+- **chore**: update the `moonbitlang/skills` pin to cc5435c (#123)
+- **note**: the sources are written for the current toolchain (`moon` 0.1.20261207), which CI installs as `latest`; older toolchains are not covered and may fail to build them
+
 ## [0.3.1] - 2026-12-01
 
 ### Fixed
@@ -150,7 +164,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-[Unreleased]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.1...HEAD>
+[Unreleased]: <https://github.com/connect0459/almanac-mbt/compare/v0.4.0...HEAD>
+[0.4.0]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.1...v0.4.0>
 [0.3.1]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.0...v0.3.1>
 [0.3.0]: <https://github.com/connect0459/almanac-mbt/compare/v0.2.1...v0.3.0>
 [0.2.1]: <https://github.com/connect0459/almanac-mbt/compare/v0.2.0...v0.2.1>
