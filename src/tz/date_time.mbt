@@ -56,7 +56,7 @@ pub fn[Tz] DateTime::from_utc(
 }
 
 ///|
-pub extend DateTime with Compare::{compare, op_lt, op_gt, op_le, op_ge}
+pub extend DateTime with Compare::{compare, lt, gt, le, ge}
 
 ///|
 /// Orders two datetimes by their UTC instant, ignoring the time zone value,

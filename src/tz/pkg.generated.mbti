@@ -53,6 +53,8 @@ pub fn[Tz] DateTime::from_timestamp_millis(Int64, Tz) -> Self[Tz]?
 pub fn[Tz] DateTime::from_timestamp_nanos(Int64, Tz) -> Self[Tz]?
 pub fn[Tz] DateTime::from_utc(@core.NaiveDateTime, Tz) -> Self[Tz]
 pub fn[Tz : TimeZone] DateTime::from_ymd_hms(Int32, Int32, Int32, Int32, Int32, Int32, Tz) -> MappedLocalTime[Self[Tz]]
+pub fn[Tz] DateTime::ge(Self[Tz], Self[Tz]) -> Bool
+pub fn[Tz] DateTime::gt(Self[Tz], Self[Tz]) -> Bool
 pub fn[Tz] DateTime::hash(Self[Tz]) -> Int32
 pub fn[Tz] DateTime::hash_combine(Self[Tz], Hasher) -> Unit
 pub fn[Tz : TimeZone] DateTime::hms(Self[Tz]) -> (Int32, Int32, Int32)
@@ -60,7 +62,9 @@ pub fn[Tz : TimeZone] DateTime::hour(Self[Tz]) -> Int32
 pub fn[Tz : TimeZone] DateTime::hour12(Self[Tz]) -> @core.ClockHour12
 pub fn[Tz : TimeZone] DateTime::is_dst(Self[Tz]) -> Bool
 pub fn[Tz : TimeZone] DateTime::iso_week(Self[Tz]) -> @core.IsoWeek
+pub fn[Tz] DateTime::le(Self[Tz], Self[Tz]) -> Bool
 pub fn[Tz : TimeZone] DateTime::leap_year(Self[Tz]) -> Bool
+pub fn[Tz] DateTime::lt(Self[Tz], Self[Tz]) -> Bool
 pub fn[Tz : TimeZone] DateTime::minute(Self[Tz]) -> Int32
 pub fn[Tz : TimeZone] DateTime::month(Self[Tz]) -> @core.Month
 pub fn[Tz : TimeZone] DateTime::month0(Self[Tz]) -> Int32
@@ -72,10 +76,6 @@ pub fn[Tz : TimeZone] DateTime::num_days_from_ce(Self[Tz]) -> Int32
 pub fn[Tz : TimeZone] DateTime::num_days_in_month(Self[Tz]) -> Int32
 pub fn[Tz : TimeZone] DateTime::num_seconds_from_midnight(Self[Tz]) -> Int32
 pub fn[Tz : TimeZone] DateTime::offset(Self[Tz]) -> FixedOffset
-pub fn[Tz] DateTime::op_ge(Self[Tz], Self[Tz]) -> Bool
-pub fn[Tz] DateTime::op_gt(Self[Tz], Self[Tz]) -> Bool
-pub fn[Tz] DateTime::op_le(Self[Tz], Self[Tz]) -> Bool
-pub fn[Tz] DateTime::op_lt(Self[Tz], Self[Tz]) -> Bool
 pub fn[Tz : TimeZone] DateTime::ordinal(Self[Tz]) -> Int32
 pub fn[Tz : TimeZone] DateTime::ordinal0(Self[Tz]) -> Int32
 pub fn[Tz : TimeZone] DateTime::output(Self[Tz], &Logger) -> Unit

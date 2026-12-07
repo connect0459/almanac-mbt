@@ -14,7 +14,7 @@ pub extend IsoWeek with Eq::{equal}
 pub extend IsoWeek with Eq::{not_equal}
 
 ///|
-pub extend IsoWeek with Compare::{compare, op_lt, op_gt, op_le, op_ge}
+pub extend IsoWeek with Compare::{compare, lt, gt, le, ge}
 
 ///|
 pub extend IsoWeek with Hash::{hash, hash_combine}

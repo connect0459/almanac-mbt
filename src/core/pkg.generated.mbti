@@ -29,13 +29,13 @@ pub struct IsoWeek {
 }
 pub fn IsoWeek::compare(Self, Self) -> Int32
 pub fn IsoWeek::equal(Self, Self) -> Bool
+pub fn IsoWeek::ge(Self, Self) -> Bool
+pub fn IsoWeek::gt(Self, Self) -> Bool
 pub fn IsoWeek::hash(Self) -> Int32
 pub fn IsoWeek::hash_combine(Self, Hasher) -> Unit
+pub fn IsoWeek::le(Self, Self) -> Bool
+pub fn IsoWeek::lt(Self, Self) -> Bool
 pub fn IsoWeek::not_equal(Self, Self) -> Bool
-pub fn IsoWeek::op_ge(Self, Self) -> Bool
-pub fn IsoWeek::op_gt(Self, Self) -> Bool
-pub fn IsoWeek::op_le(Self, Self) -> Bool
-pub fn IsoWeek::op_lt(Self, Self) -> Bool
 pub fn IsoWeek::output(Self, &Logger) -> Unit
 pub fn IsoWeek::to_repr(Self) -> @debug.Repr
 pub fn IsoWeek::to_string(Self) -> String
@@ -64,16 +64,16 @@ pub fn Month::compare(Self, Self) -> Int32
 pub fn Month::equal(Self, Self) -> Bool
 pub fn Month::from_name(String) -> Self?
 pub fn Month::from_number(Int32) -> Self?
+pub fn Month::ge(Self, Self) -> Bool
+pub fn Month::gt(Self, Self) -> Bool
 pub fn Month::hash(Self) -> Int32
 pub fn Month::hash_combine(Self, Hasher) -> Unit
+pub fn Month::le(Self, Self) -> Bool
+pub fn Month::lt(Self, Self) -> Bool
 pub fn Month::name(Self) -> String
 pub fn Month::not_equal(Self, Self) -> Bool
 pub fn Month::num_days(Self, Int32) -> Int32
 pub fn Month::number(Self) -> Int32
-pub fn Month::op_ge(Self, Self) -> Bool
-pub fn Month::op_gt(Self, Self) -> Bool
-pub fn Month::op_le(Self, Self) -> Bool
-pub fn Month::op_lt(Self, Self) -> Bool
 pub fn Month::output(Self, &Logger) -> Unit
 pub fn Month::pred(Self) -> Self
 pub fn Month::succ(Self) -> Self
@@ -120,21 +120,21 @@ pub fn NaiveDate::from_num_days_from_ce(Int32) -> Self?
 pub fn NaiveDate::from_weekday_of_month(Int32, Int32, Weekday, Int32) -> Self?
 pub fn NaiveDate::from_ymd(Int32, Int32, Int32) -> Self?
 pub fn NaiveDate::from_yo(Int32, Int32) -> Self?
+pub fn NaiveDate::ge(Self, Self) -> Bool
+pub fn NaiveDate::gt(Self, Self) -> Bool
 pub fn NaiveDate::hash(Self) -> Int32
 pub fn NaiveDate::hash_combine(Self, Hasher) -> Unit
 pub fn NaiveDate::iso_week(Self) -> IsoWeek
 pub fn NaiveDate::iter_days(Self) -> NaiveDateDaysIterator
 pub fn NaiveDate::iter_weeks(Self) -> NaiveDateWeeksIterator
+pub fn NaiveDate::le(Self, Self) -> Bool
 pub fn NaiveDate::leap_year(Self) -> Bool
+pub fn NaiveDate::lt(Self, Self) -> Bool
 pub fn NaiveDate::month(Self) -> Month
 pub fn NaiveDate::month0(Self) -> Int32
 pub fn NaiveDate::not_equal(Self, Self) -> Bool
 pub fn NaiveDate::num_days_from_ce(Self) -> Int32
 pub fn NaiveDate::num_days_in_month(Self) -> Int32
-pub fn NaiveDate::op_ge(Self, Self) -> Bool
-pub fn NaiveDate::op_gt(Self, Self) -> Bool
-pub fn NaiveDate::op_le(Self, Self) -> Bool
-pub fn NaiveDate::op_lt(Self, Self) -> Bool
 pub fn NaiveDate::ordinal(Self) -> Int32
 pub fn NaiveDate::ordinal0(Self) -> Int32
 pub fn NaiveDate::output(Self, &Logger) -> Unit
@@ -210,13 +210,17 @@ pub fn NaiveDateTime::from_timestamp_micros(Int64) -> Self?
 pub fn NaiveDateTime::from_timestamp_millis(Int64) -> Self?
 pub fn NaiveDateTime::from_timestamp_nanos(Int64) -> Self?
 pub fn NaiveDateTime::from_ymd_hms(Int32, Int32, Int32, Int32, Int32, Int32) -> Self?
+pub fn NaiveDateTime::ge(Self, Self) -> Bool
+pub fn NaiveDateTime::gt(Self, Self) -> Bool
 pub fn NaiveDateTime::hash(Self) -> Int32
 pub fn NaiveDateTime::hash_combine(Self, Hasher) -> Unit
 pub fn NaiveDateTime::hms(Self) -> (Int32, Int32, Int32)
 pub fn NaiveDateTime::hour(Self) -> Int32
 pub fn NaiveDateTime::hour12(Self) -> ClockHour12
 pub fn NaiveDateTime::iso_week(Self) -> IsoWeek
+pub fn NaiveDateTime::le(Self, Self) -> Bool
 pub fn NaiveDateTime::leap_year(Self) -> Bool
+pub fn NaiveDateTime::lt(Self, Self) -> Bool
 pub fn NaiveDateTime::minute(Self) -> Int32
 pub fn NaiveDateTime::month(Self) -> Month
 pub fn NaiveDateTime::month0(Self) -> Int32
@@ -226,10 +230,6 @@ pub fn NaiveDateTime::not_equal(Self, Self) -> Bool
 pub fn NaiveDateTime::num_days_from_ce(Self) -> Int32
 pub fn NaiveDateTime::num_days_in_month(Self) -> Int32
 pub fn NaiveDateTime::num_seconds_from_midnight(Self) -> Int32
-pub fn NaiveDateTime::op_ge(Self, Self) -> Bool
-pub fn NaiveDateTime::op_gt(Self, Self) -> Bool
-pub fn NaiveDateTime::op_le(Self, Self) -> Bool
-pub fn NaiveDateTime::op_lt(Self, Self) -> Bool
 pub fn NaiveDateTime::ordinal(Self) -> Int32
 pub fn NaiveDateTime::ordinal0(Self) -> Int32
 pub fn NaiveDateTime::output(Self, &Logger) -> Unit
@@ -304,20 +304,20 @@ pub fn NaiveTime::from_hms_micro(Int32, Int32, Int32, Int32) -> Self?
 pub fn NaiveTime::from_hms_milli(Int32, Int32, Int32, Int32) -> Self?
 pub fn NaiveTime::from_hms_nano(Int32, Int32, Int32, Int32) -> Self?
 pub fn NaiveTime::from_num_seconds_from_midnight(Int32, Int32) -> Self?
+pub fn NaiveTime::ge(Self, Self) -> Bool
+pub fn NaiveTime::gt(Self, Self) -> Bool
 pub fn NaiveTime::hash(Self) -> Int32
 pub fn NaiveTime::hash_combine(Self, Hasher) -> Unit
 pub fn NaiveTime::hms(Self) -> (Int32, Int32, Int32)
 pub fn NaiveTime::hour(Self) -> Int32
 pub fn NaiveTime::hour12(Self) -> ClockHour12
+pub fn NaiveTime::le(Self, Self) -> Bool
+pub fn NaiveTime::lt(Self, Self) -> Bool
 pub fn NaiveTime::midnight() -> Self
 pub fn NaiveTime::minute(Self) -> Int32
 pub fn NaiveTime::nanosecond(Self) -> Int32
 pub fn NaiveTime::not_equal(Self, Self) -> Bool
 pub fn NaiveTime::num_seconds_from_midnight(Self) -> Int32
-pub fn NaiveTime::op_ge(Self, Self) -> Bool
-pub fn NaiveTime::op_gt(Self, Self) -> Bool
-pub fn NaiveTime::op_le(Self, Self) -> Bool
-pub fn NaiveTime::op_lt(Self, Self) -> Bool
 pub fn NaiveTime::output(Self, &Logger) -> Unit
 pub fn NaiveTime::overflowing_add_signed(Self, TimeDelta) -> (Self, Int64)
 pub fn NaiveTime::overflowing_sub_signed(Self, TimeDelta) -> (Self, Int64)
@@ -347,14 +347,14 @@ pub fn NaiveWeek::compare(Self, Self) -> Int32
 pub fn NaiveWeek::days(Self) -> Array[NaiveDate]
 pub fn NaiveWeek::equal(Self, Self) -> Bool
 pub fn NaiveWeek::first_day(Self) -> NaiveDate
+pub fn NaiveWeek::ge(Self, Self) -> Bool
+pub fn NaiveWeek::gt(Self, Self) -> Bool
 pub fn NaiveWeek::hash(Self) -> Int32
 pub fn NaiveWeek::hash_combine(Self, Hasher) -> Unit
 pub fn NaiveWeek::last_day(Self) -> NaiveDate
+pub fn NaiveWeek::le(Self, Self) -> Bool
+pub fn NaiveWeek::lt(Self, Self) -> Bool
 pub fn NaiveWeek::not_equal(Self, Self) -> Bool
-pub fn NaiveWeek::op_ge(Self, Self) -> Bool
-pub fn NaiveWeek::op_gt(Self, Self) -> Bool
-pub fn NaiveWeek::op_le(Self, Self) -> Bool
-pub fn NaiveWeek::op_lt(Self, Self) -> Bool
 pub fn NaiveWeek::to_repr(Self) -> @debug.Repr
 pub impl Compare for NaiveWeek
 pub impl Eq for NaiveWeek
@@ -419,10 +419,14 @@ pub fn TimeDelta::default() -> Self
 pub fn TimeDelta::div(Self, Int32) -> Self
 pub fn TimeDelta::equal(Self, Self) -> Bool
 pub fn TimeDelta::from_seconds_double(Double) -> Self?
+pub fn TimeDelta::ge(Self, Self) -> Bool
+pub fn TimeDelta::gt(Self, Self) -> Bool
 pub fn TimeDelta::hash(Self) -> Int32
 pub fn TimeDelta::hash_combine(Self, Hasher) -> Unit
 pub fn TimeDelta::hours(Int64) -> Self?
 pub fn TimeDelta::is_zero(Self) -> Bool
+pub fn TimeDelta::le(Self, Self) -> Bool
+pub fn TimeDelta::lt(Self, Self) -> Bool
 pub fn TimeDelta::max_value() -> Self
 pub fn TimeDelta::microseconds(Int64) -> Self?
 pub fn TimeDelta::milliseconds(Int64) -> Self?
@@ -442,10 +446,6 @@ pub fn TimeDelta::num_nanoseconds(Self) -> Int64?
 pub fn TimeDelta::num_seconds(Self) -> Int64
 pub fn TimeDelta::num_weeks(Self) -> Int64
 pub fn TimeDelta::of(weeks? : Int64, days? : Int64, hours? : Int64, minutes? : Int64, seconds? : Int64, milliseconds? : Int64, microseconds? : Int64, nanoseconds? : Int64) -> Self?
-pub fn TimeDelta::op_ge(Self, Self) -> Bool
-pub fn TimeDelta::op_gt(Self, Self) -> Bool
-pub fn TimeDelta::op_le(Self, Self) -> Bool
-pub fn TimeDelta::op_lt(Self, Self) -> Bool
 pub fn TimeDelta::output(Self, &Logger) -> Unit
 pub fn TimeDelta::round(Self, Self) -> Result[Self, RoundingError]
 pub fn TimeDelta::round_up(Self, Self) -> Result[Self, RoundingError]

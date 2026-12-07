@@ -18,7 +18,7 @@ pub extend NaiveTime with Eq::{equal}
 pub extend NaiveTime with Eq::{not_equal}
 
 ///|
-pub extend NaiveTime with Compare::{compare, op_lt, op_gt, op_le, op_ge}
+pub extend NaiveTime with Compare::{compare, lt, gt, le, ge}
 
 ///|
 pub extend NaiveTime with Hash::{hash, hash_combine}
