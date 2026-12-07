@@ -27,6 +27,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-07
+
+### Miscellaneous
+
+- **repo**: rename the repository from `almanac` to `almanac-mbt`, so the suffix states the implementation platform; the module name `connect0459/almanac` and the `@almanac` alias are unchanged, and the repository URL in `moon.mod` and the documentation links now point at the new name (#124)
+- **chore**: update the `moonbitlang/skills` pin to cc5435c (#123)
+- **note**: no public API or behavior changes since 0.3.1
+
 ## [0.3.1] - 2026-12-01
 
 ### Fixed
@@ -150,7 +158,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-[Unreleased]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.1...HEAD>
+[Unreleased]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.2...HEAD>
+[0.3.2]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.1...v0.3.2>
 [0.3.1]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.0...v0.3.1>
 [0.3.0]: <https://github.com/connect0459/almanac-mbt/compare/v0.2.1...v0.3.0>
 [0.2.1]: <https://github.com/connect0459/almanac-mbt/compare/v0.2.0...v0.2.1>
