@@ -23,7 +23,7 @@ pub extend Month with Eq::{equal}
 pub extend Month with Eq::{not_equal}
 
 ///|
-pub extend Month with Compare::{compare, op_lt, op_gt, op_le, op_ge}
+pub extend Month with Compare::{compare, lt, gt, le, ge}
 
 ///|
 pub extend Month with Hash::{hash, hash_combine}

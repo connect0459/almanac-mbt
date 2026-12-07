@@ -58,7 +58,7 @@ pub impl Compare for NaiveWeek with fn compare(self, other) {
 }
 
 ///|
-pub extend NaiveWeek with Compare::{compare, op_lt, op_gt, op_le, op_ge}
+pub extend NaiveWeek with Compare::{compare, lt, gt, le, ge}
 
 ///|
 pub impl Hash for NaiveWeek with fn hash_combine(self, hasher) {
