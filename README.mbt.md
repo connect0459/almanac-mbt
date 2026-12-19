@@ -1,4 +1,4 @@
-# almanac
+# almanac-mbt
 
 [![CI](https://github.com/connect0459/almanac-mbt/actions/workflows/ci.yml/badge.svg)](https://github.com/connect0459/almanac-mbt/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/connect0459/almanac-mbt/blob/main/LICENSE)
