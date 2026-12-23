@@ -12,9 +12,9 @@
 /// `first_day`, `last_day` and `days` abort if they would leave the range,
 /// and `checked_first_day`, `checked_last_day` and `checked_days` return
 /// `None` instead.
-pub struct NaiveWeek {
-  priv date : NaiveDate
-  priv start : Weekday
+struct NaiveWeek {
+  date : NaiveDate
+  start : Weekday
 }
 
 ///|

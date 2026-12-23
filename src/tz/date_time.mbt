@@ -9,9 +9,9 @@
 /// zone value, so the same instant expressed in different zones is equal,
 /// hashes alike and compares as `0`.
 #derive(@debug.Debug)
-pub struct DateTime[Tz] {
-  priv datetime : @core.NaiveDateTime
-  priv tz : Tz
+struct DateTime[Tz] {
+  datetime : @core.NaiveDateTime
+  tz : Tz
 }
 
 ///|

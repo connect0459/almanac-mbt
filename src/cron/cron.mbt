@@ -10,15 +10,15 @@
 /// A fire time inside a spring-forward gap does not exist and is skipped. A
 /// fire time inside a fall-back fold fires once, at the earlier occurrence.
 #derive(Eq, Hash, @debug.Debug)
-pub struct Cron {
-  priv seconds : Int64
-  priv minutes : Int64
-  priv hours : Int64
-  priv days : Int64
-  priv months : Int64
-  priv weekdays : Int64
-  priv day_star : Bool
-  priv weekday_star : Bool
+struct Cron {
+  seconds : Int64
+  minutes : Int64
+  hours : Int64
+  days : Int64
+  months : Int64
+  weekdays : Int64
+  day_star : Bool
+  weekday_star : Bool
 }
 
 ///|

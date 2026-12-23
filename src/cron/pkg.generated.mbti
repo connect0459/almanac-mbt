@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "connect0459/almanac/cron"
 
 import {
@@ -22,9 +22,7 @@ pub impl Show for CronError
 
 // Types and methods
 #derive(Eq, Hash, @debug.Debug)
-pub struct Cron {
-  // private fields
-}
+type Cron
 pub fn Cron::equal(Self, Self) -> Bool
 pub fn Cron::hash(Self) -> Int32
 pub fn Cron::hash_combine(Self, Hasher) -> Unit

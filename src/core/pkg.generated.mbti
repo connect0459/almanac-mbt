@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "connect0459/almanac/core"
 
 import {
@@ -12,9 +12,7 @@ pub fn is_leap_year(Int32) -> Bool
 
 // Types and methods
 #derive(Eq, Hash, @debug.Debug)
-pub struct ClockHour12 {
-  // private fields
-}
+type ClockHour12
 pub fn ClockHour12::equal(Self, Self) -> Bool
 pub fn ClockHour12::hash(Self) -> Int32
 pub fn ClockHour12::hash_combine(Self, Hasher) -> Unit
@@ -24,9 +22,7 @@ pub fn ClockHour12::not_equal(Self, Self) -> Bool
 pub fn ClockHour12::to_repr(Self) -> @debug.Repr
 
 #derive(Compare, Eq, Hash, @debug.Debug)
-pub struct IsoWeek {
-  // private fields
-}
+type IsoWeek
 pub fn IsoWeek::compare(Self, Self) -> Int32
 pub fn IsoWeek::equal(Self, Self) -> Bool
 pub fn IsoWeek::ge(Self, Self) -> Bool
@@ -82,9 +78,7 @@ pub fn Month::to_string(Self) -> String
 pub impl Show for Month
 
 #derive(Compare, Eq, Hash, @debug.Debug)
-pub struct NaiveDate {
-  // private fields
-}
+type NaiveDate
 pub fn NaiveDate::abs_diff_days(Self, Self) -> Int64
 pub fn NaiveDate::add_days(Self, Int32) -> Self
 pub fn NaiveDate::add_months(Self, Int32) -> Self
@@ -168,9 +162,7 @@ pub impl Default for NaiveDate
 pub impl Show for NaiveDate
 
 #derive(@debug.Debug)
-pub struct NaiveDateDaysIterator {
-  // private fields
-}
+type NaiveDateDaysIterator
 pub fn NaiveDateDaysIterator::iter(Self) -> Iter[NaiveDate]
 pub fn NaiveDateDaysIterator::length(Self) -> Int32
 pub fn NaiveDateDaysIterator::next(Self) -> NaiveDate?
@@ -178,9 +170,7 @@ pub fn NaiveDateDaysIterator::next_back(Self) -> NaiveDate?
 pub fn NaiveDateDaysIterator::to_repr(Self) -> @debug.Repr
 
 #derive(Compare, Eq, Hash, @debug.Debug)
-pub struct NaiveDateTime {
-  // private fields
-}
+type NaiveDateTime
 pub fn NaiveDateTime::add_days(Self, Int32) -> Self
 pub fn NaiveDateTime::add_months(Self, Int32) -> Self
 pub fn NaiveDateTime::add_period(Self, Period) -> Self
@@ -283,9 +273,7 @@ pub impl Default for NaiveDateTime
 pub impl Show for NaiveDateTime
 
 #derive(@debug.Debug)
-pub struct NaiveDateWeeksIterator {
-  // private fields
-}
+type NaiveDateWeeksIterator
 pub fn NaiveDateWeeksIterator::iter(Self) -> Iter[NaiveDate]
 pub fn NaiveDateWeeksIterator::length(Self) -> Int32
 pub fn NaiveDateWeeksIterator::next(Self) -> NaiveDate?
@@ -293,9 +281,7 @@ pub fn NaiveDateWeeksIterator::next_back(Self) -> NaiveDate?
 pub fn NaiveDateWeeksIterator::to_repr(Self) -> @debug.Repr
 
 #derive(Compare, Eq, Hash, @debug.Debug)
-pub struct NaiveTime {
-  // private fields
-}
+type NaiveTime
 pub fn NaiveTime::compare(Self, Self) -> Int32
 pub fn NaiveTime::default() -> Self
 pub fn NaiveTime::equal(Self, Self) -> Bool
@@ -337,9 +323,7 @@ pub impl Timelike for NaiveTime
 pub impl Default for NaiveTime
 pub impl Show for NaiveTime
 
-pub struct NaiveWeek {
-  // private fields
-}
+type NaiveWeek
 pub fn NaiveWeek::checked_days(Self) -> Array[NaiveDate]?
 pub fn NaiveWeek::checked_first_day(Self) -> NaiveDate?
 pub fn NaiveWeek::checked_last_day(Self) -> NaiveDate?
@@ -362,9 +346,7 @@ pub impl Hash for NaiveWeek
 pub impl @debug.Debug for NaiveWeek
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct Period {
-  // private fields
-}
+type Period
 pub fn Period::checked_add(Self, Self) -> Self?
 pub fn Period::checked_mul(Self, Int32) -> Self?
 pub fn Period::checked_neg(Self) -> Self?
@@ -400,9 +382,7 @@ pub fn RoundingError::to_string(Self) -> String
 pub impl Show for RoundingError
 
 #derive(Compare, Eq, Hash, @debug.Debug)
-pub struct TimeDelta {
-  // private fields
-}
+type TimeDelta
 pub fn TimeDelta::abs(Self) -> Self
 pub fn TimeDelta::add(Self, Self) -> Self
 pub fn TimeDelta::as_hours_double(Self) -> Double
@@ -501,9 +481,7 @@ pub fn Weekday::to_string(Self) -> String
 pub impl Show for Weekday
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct WeekdaySet {
-  // private fields
-}
+type WeekdaySet
 pub fn WeekdaySet::all() -> Self
 pub fn WeekdaySet::contains(Self, Weekday) -> Bool
 pub fn WeekdaySet::default() -> Self
@@ -537,9 +515,7 @@ pub impl Default for WeekdaySet
 pub impl Show for WeekdaySet
 
 #derive(@debug.Debug)
-pub struct WeekdaySetIterator {
-  // private fields
-}
+type WeekdaySetIterator
 pub fn WeekdaySetIterator::iter(Self) -> Iter[Weekday]
 pub fn WeekdaySetIterator::length(Self) -> Int32
 pub fn WeekdaySetIterator::next(Self) -> Weekday?
@@ -547,9 +523,7 @@ pub fn WeekdaySetIterator::next_back(Self) -> Weekday?
 pub fn WeekdaySetIterator::to_repr(Self) -> @debug.Repr
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct YearCe {
-  // private fields
-}
+type YearCe
 pub fn YearCe::equal(Self, Self) -> Bool
 pub fn YearCe::hash(Self) -> Int32
 pub fn YearCe::hash_combine(Self, Hasher) -> Unit

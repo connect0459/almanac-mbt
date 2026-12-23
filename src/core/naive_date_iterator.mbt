@@ -19,9 +19,9 @@ const ITER_BOUND_DAYS : Int32 = 100_000_000
 /// state, and the method that creates it (`NaiveDate::iter_days`) returns a fresh iterator on
 /// every call, leaving the date unchanged.
 #derive(@debug.Debug)
-pub struct NaiveDateDaysIterator {
-  priv mut value : NaiveDate
-  priv mut end : NaiveDate
+struct NaiveDateDaysIterator {
+  mut value : NaiveDate
+  mut end : NaiveDate
 }
 
 ///|
@@ -87,9 +87,9 @@ pub fn NaiveDateDaysIterator::iter(
 /// state, and the method that creates it (`NaiveDate::iter_weeks`) returns a fresh iterator on
 /// every call, leaving the date unchanged.
 #derive(@debug.Debug)
-pub struct NaiveDateWeeksIterator {
-  priv mut value : NaiveDate
-  priv mut end : NaiveDate
+struct NaiveDateWeeksIterator {
+  mut value : NaiveDate
+  mut end : NaiveDate
 }
 
 ///|

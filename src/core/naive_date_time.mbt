@@ -1,9 +1,9 @@
 ///|
 /// A date and time of day, without a time zone.
 #derive(Eq, Compare, Hash, @debug.Debug)
-pub struct NaiveDateTime {
-  priv date : NaiveDate
-  priv time : NaiveTime
+struct NaiveDateTime {
+  date : NaiveDate
+  time : NaiveTime
 }
 
 ///|
