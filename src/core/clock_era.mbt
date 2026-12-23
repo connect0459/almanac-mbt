@@ -3,9 +3,9 @@
 /// (`is_ce`, years `1` and later) and the positive number of the year within
 /// that era, so year `0` is `1` BCE. See `NaiveDate::year_ce`.
 #derive(Eq, Hash, @debug.Debug)
-pub struct YearCe {
-  priv is_ce : Bool
-  priv year : Int32
+struct YearCe {
+  is_ce : Bool
+  year : Int32
 }
 
 ///|
@@ -33,9 +33,9 @@ pub fn YearCe::year(self : YearCe) -> Int32 {
 /// An hour on a 12-hour clock: whether it is PM (`is_pm`) and the hour,
 /// `1..=12`, where midnight and noon read `12`. See `NaiveTime::hour12`.
 #derive(Eq, Hash, @debug.Debug)
-pub struct ClockHour12 {
-  priv is_pm : Bool
-  priv hour : Int32
+struct ClockHour12 {
+  is_pm : Bool
+  hour : Int32
 }
 
 ///|

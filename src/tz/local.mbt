@@ -14,8 +14,8 @@ priv enum LocalKind {
 /// followed, and a name without a mapping gives `None`); on `js` from the
 /// runtime's `Intl` zone name; on `wasm` and `wasm-gc` from `$TZ` alone, since
 /// neither has host-provided file access.
-pub struct Local {
-  priv kind : LocalKind
+struct Local {
+  kind : LocalKind
 }
 
 ///|

@@ -6,54 +6,54 @@
 /// with each other. Opaque: the same `Parsed` can be resolved several ways
 /// (`to_date`, `to_time`, ...) without re-parsing.
 #derive(Eq, @debug.Debug)
-pub struct Parsed {
-  priv year : Int32?
-  priv month : Int32?
-  priv day : Int32?
-  priv ordinal : Int32?
-  priv hour : Int32?
-  priv minute : Int32?
-  priv second : Int32?
-  priv nanosecond : Int32?
-  priv weekday : @core.Weekday?
-  priv offset_secs : Int32?
+struct Parsed {
+  year : Int32?
+  month : Int32?
+  day : Int32?
+  ordinal : Int32?
+  hour : Int32?
+  minute : Int32?
+  second : Int32?
+  nanosecond : Int32?
+  weekday : @core.Weekday?
+  offset_secs : Int32?
   /// `%I`/`%l`: the hour on a 12-hour clock (`1..=12`), reconciled with
   /// `is_pm` (and cross-checked against `hour`, if also present) by
   /// `resolve_hour`.
-  priv hour12 : Int32?
+  hour12 : Int32?
   /// `%p`/`%P`: whether the 12-hour clock reading is PM.
-  priv is_pm : Bool?
+  is_pm : Bool?
   /// `%C`: the calendar year divided by 100, reconciled with `year`
   /// and/or `year_mod_100` by `resolve_year`.
-  priv year_div_100 : Int32?
+  year_div_100 : Int32?
   /// `%y`: the calendar year modulo 100. See `resolve_year`.
-  priv year_mod_100 : Int32?
+  year_mod_100 : Int32?
   /// `%q`: cross-checked, like `ordinal`/`weekday`, against an
   /// already-determined date rather than used to construct one (a
   /// quarter alone doesn't determine a day).
-  priv quarter : Int32?
+  quarter : Int32?
   /// `%U`: the Sunday-based week number, combined with `weekday` by
   /// `resolve_date_from_week` when no month/day/ordinal is present, or
   /// else cross-checked against the constructed date.
-  priv week_sunday : Int32?
+  week_sunday : Int32?
   /// `%W`: the Monday-based week number. See `week_sunday`.
-  priv week_monday : Int32?
+  week_monday : Int32?
   /// `%Z`: the zone name text as it appeared (never validated). Only
   /// `parse_date_time_in` consults it, to resolve an abbreviation through
   /// the target zone; every other entry point discards it.
-  priv zone_name : String?
+  zone_name : String?
   /// `%G`: the ISO week-based year, combined with `iso_week` and `weekday`
   /// by `resolve_date_from_iso_week`, or else cross-checked against the
   /// constructed date.
-  priv iso_year : Int32?
+  iso_year : Int32?
   /// `%g`: the ISO week-based year modulo 100. See `resolve_iso_year`.
-  priv iso_year_mod_100 : Int32?
+  iso_year_mod_100 : Int32?
   /// `%V`: the ISO week number. See `iso_year`.
-  priv iso_week : Int32?
+  iso_week : Int32?
   /// `%s`: the Unix timestamp in whole seconds, naming a UTC instant.
   /// Only the date-time resolvers use it (see `resolve_at_timestamp`);
   /// `to_date`/`to_time` ignore it.
-  priv timestamp : Int64?
+  timestamp : Int64?
 }
 
 ///|

@@ -3,17 +3,17 @@
 /// weekday names (`%B`, `%b`, `%A`, `%a`), the day-period markers (`%p`,
 /// `%P`) and the layouts `%x`, `%X`, `%c` and `%r` expand to. Immutable;
 /// build one with `Locale::new`, or use `Locale::posix`.
-pub struct Locale {
-  priv long_months : Array[String]
-  priv short_months : Array[String]
-  priv long_weekdays : Array[String]
-  priv short_weekdays : Array[String]
-  priv am : String
-  priv pm : String
-  priv date_format : String
-  priv time_format : String
-  priv date_time_format : String
-  priv time_format_12h : String
+struct Locale {
+  long_months : Array[String]
+  short_months : Array[String]
+  long_weekdays : Array[String]
+  short_weekdays : Array[String]
+  am : String
+  pm : String
+  date_format : String
+  time_format : String
+  date_time_format : String
+  time_format_12h : String
 }
 
 ///|

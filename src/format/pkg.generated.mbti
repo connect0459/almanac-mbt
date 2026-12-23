@@ -205,9 +205,7 @@ pub fn Item::equal(Self, Self) -> Bool
 pub fn Item::not_equal(Self, Self) -> Bool
 pub fn Item::to_repr(Self) -> @debug.Repr
 
-pub struct Locale {
-  // private fields
-}
+type Locale
 pub fn Locale::am_pm(Self, Bool) -> String
 pub fn Locale::date_format(Self) -> String
 pub fn Locale::date_time_format(Self) -> String
@@ -265,9 +263,7 @@ pub fn PadMode::not_equal(Self, Self) -> Bool
 pub fn PadMode::to_repr(Self) -> @debug.Repr
 
 #derive(Eq, @debug.Debug)
-pub struct Parsed {
-  // private fields
-}
+type Parsed
 pub fn Parsed::equal(Self, Self) -> Bool
 pub fn Parsed::new() -> Self
 pub fn Parsed::not_equal(Self, Self) -> Bool

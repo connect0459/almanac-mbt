@@ -6,9 +6,9 @@
 ///
 /// Two zones are equal only when both the name and the offset are equal.
 #derive(Eq, Hash, @debug.Debug)
-pub struct FixedZone {
-  priv name : String
-  priv offset : FixedOffset
+struct FixedZone {
+  name : String
+  offset : FixedOffset
 }
 
 ///|

@@ -10,9 +10,9 @@
 /// state, and the method that creates it (`WeekdaySet::iter_from`) returns a fresh iterator on
 /// every call, leaving the set unchanged.
 #derive(@debug.Debug)
-pub struct WeekdaySetIterator {
-  priv mut remaining : WeekdaySet
-  priv start : Weekday
+struct WeekdaySetIterator {
+  mut remaining : WeekdaySet
+  start : Weekday
 }
 
 ///|

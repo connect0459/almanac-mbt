@@ -34,12 +34,12 @@ priv struct DstRule {
 /// `TZ` environment variable), used to extrapolate offsets for instants
 /// past a TZif file's last recorded transition.
 #derive(Eq, Hash, @debug.Debug)
-pub struct PosixTz {
-  priv std_offset : Int32
-  priv std_name : String
-  priv dst_offset : Int32?
-  priv dst_name : String?
-  priv rule : DstRule?
+struct PosixTz {
+  std_offset : Int32
+  std_name : String
+  dst_offset : Int32?
+  dst_name : String?
+  rule : DstRule?
 }
 
 ///|

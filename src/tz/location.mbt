@@ -8,10 +8,10 @@
 /// is a different `Location` from the canonical one even when it resolves
 /// identically.
 #derive(Eq, Hash, @debug.Debug)
-pub struct Location {
-  priv tzif : TzifData
-  priv posix_tz : PosixTz?
-  priv name : String?
+struct Location {
+  tzif : TzifData
+  posix_tz : PosixTz?
+  name : String?
 }
 
 ///|
@@ -303,9 +303,9 @@ pub fn Location::type_at(
 /// (inclusive) until `end` (exclusive). `None` on either side means
 /// unbounded in that direction.
 #derive(Eq, Hash, @debug.Debug)
-pub struct TransitionBounds {
-  priv start : @core.NaiveDateTime?
-  priv end : @core.NaiveDateTime?
+struct TransitionBounds {
+  start : @core.NaiveDateTime?
+  end : @core.NaiveDateTime?
 }
 
 ///|

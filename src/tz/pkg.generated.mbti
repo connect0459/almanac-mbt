@@ -15,9 +15,7 @@ pub fn parse_tzif(Bytes) -> TzifData?
 
 // Types and methods
 #derive(@debug.Debug)
-pub struct DateTime[Tz] {
-  // private fields
-}
+type DateTime[Tz]
 pub fn[Tz : TimeZone] DateTime::add_days(Self[Tz], Int32) -> Self[Tz]
 pub fn[Tz : TimeZone] DateTime::add_months(Self[Tz], Int32) -> Self[Tz]
 pub fn[Tz] DateTime::add_offset(Self[Tz], FixedOffset) -> Self[Tz]
@@ -137,9 +135,7 @@ pub impl[Tz] Hash for DateTime[Tz]
 pub impl[Tz : TimeZone] Show for DateTime[Tz]
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct FixedOffset {
-  // private fields
-}
+type FixedOffset
 pub fn FixedOffset::east(Int32) -> Self?
 pub fn FixedOffset::equal(Self, Self) -> Bool
 pub fn FixedOffset::hash(Self) -> Int32
@@ -161,9 +157,7 @@ pub impl TimeZone for FixedOffset
 pub impl Show for FixedOffset
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct FixedZone {
-  // private fields
-}
+type FixedZone
 pub fn FixedZone::equal(Self, Self) -> Bool
 pub fn FixedZone::hash(Self) -> Int32
 pub fn FixedZone::hash_combine(Self, Hasher) -> Unit
@@ -183,9 +177,7 @@ pub fn FixedZone::zone_name(Self, @core.NaiveDateTime) -> String
 pub impl TimeZone for FixedZone
 pub impl Show for FixedZone
 
-pub struct Local {
-  // private fields
-}
+type Local
 pub fn Local::is_dst(Self, @core.NaiveDateTime) -> Bool
 pub fn Local::new() -> Self?
 pub fn Local::now() -> DateTime[Self]?
@@ -197,9 +189,7 @@ pub fn Local::zone_name(Self, @core.NaiveDateTime) -> String
 pub impl TimeZone for Local
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct LocalTimeType {
-  // private fields
-}
+type LocalTimeType
 pub fn LocalTimeType::abbreviation(Self) -> String
 pub fn LocalTimeType::equal(Self, Self) -> Bool
 pub fn LocalTimeType::hash(Self) -> Int32
@@ -211,9 +201,7 @@ pub fn LocalTimeType::to_repr(Self) -> @debug.Repr
 pub fn LocalTimeType::utc_offset(Self) -> Int32
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct Location {
-  // private fields
-}
+type Location
 pub fn Location::equal(Self, Self) -> Bool
 pub fn Location::from_tzif_bytes(Bytes) -> Self?
 pub fn Location::from_tzif_bytes_named(String, Bytes) -> Self?
@@ -255,9 +243,7 @@ pub fn[T : @debug.Debug] MappedLocalTime::to_repr(Self[T]) -> @debug.Repr
 pub fn[T] MappedLocalTime::unwrap(Self[T]) -> T
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct PosixTz {
-  // private fields
-}
+type PosixTz
 pub fn PosixTz::equal(Self, Self) -> Bool
 pub fn PosixTz::hash(Self) -> Int32
 pub fn PosixTz::hash_combine(Self, Hasher) -> Unit
@@ -273,9 +259,7 @@ pub fn PosixTz::zone_name(Self, @core.NaiveDateTime) -> String
 pub impl TimeZone for PosixTz
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct TransitionBounds {
-  // private fields
-}
+type TransitionBounds
 pub fn TransitionBounds::end(Self) -> @core.NaiveDateTime?
 pub fn TransitionBounds::equal(Self, Self) -> Bool
 pub fn TransitionBounds::hash(Self) -> Int32
@@ -285,9 +269,7 @@ pub fn TransitionBounds::start(Self) -> @core.NaiveDateTime?
 pub fn TransitionBounds::to_repr(Self) -> @debug.Repr
 
 #derive(Eq, Hash, @debug.Debug)
-pub struct TzifData {
-  // private fields
-}
+type TzifData
 pub fn TzifData::equal(Self, Self) -> Bool
 pub fn TzifData::hash(Self) -> Int32
 pub fn TzifData::hash_combine(Self, Hasher) -> Unit

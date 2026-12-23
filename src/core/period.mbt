@@ -6,10 +6,10 @@
 /// kept as given and carry independent signs, so `months=14` and
 /// `years=1, months=2` are distinct values.
 #derive(Eq, Hash, @debug.Debug)
-pub struct Period {
-  priv years : Int32
-  priv months : Int32
-  priv days : Int32
+struct Period {
+  years : Int32
+  months : Int32
+  days : Int32
 }
 
 ///|

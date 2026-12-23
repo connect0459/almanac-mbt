@@ -6,9 +6,9 @@
 /// `0..=999_999_999`, but may reach `1_999_999_999` to represent a leap
 /// second at `second() == 59` (see `nanosecond`).
 #derive(Eq, Compare, Hash, @debug.Debug)
-pub struct NaiveTime {
-  priv secs : Int32
-  priv frac : Int32
+struct NaiveTime {
+  secs : Int32
+  frac : Int32
 }
 
 ///|
