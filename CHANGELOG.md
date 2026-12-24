@@ -27,6 +27,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-24
+
+### Miscellaneous
+
+- **refactor**: declare the types that hide all their fields as abstract types, which clears a warning that the current toolchain reports when the module is built directly and that fails `moon check --deny-warn`; they expose the type name only, as before (#132)
+- **docs**: allow docstrings on public APIs, simplify the Git conventions in the agent instructions, and update the README title to match the renamed repository (#128, #130)
+- **ci**: bump `softprops/action-gh-release` from 3.0.4 to 3.0.5 and `hustcer/setup-moonbit` from 1.26 to 1.27, and fail the CI gate on any result other than success or skipped (#129, #131, #133)
+- **note**: the sources are written for the current toolchain (`moon` 0.1.20261218), which CI installs as `latest`; older toolchains are not covered and may fail to build them
+
 ## [0.4.0] - 2026-12-07
 
 ### Changed
@@ -164,7 +173,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-[Unreleased]: <https://github.com/connect0459/almanac-mbt/compare/v0.4.0...HEAD>
+[Unreleased]: <https://github.com/connect0459/almanac-mbt/compare/v0.4.1...HEAD>
+[0.4.1]: <https://github.com/connect0459/almanac-mbt/compare/v0.4.0...v0.4.1>
 [0.4.0]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.1...v0.4.0>
 [0.3.1]: <https://github.com/connect0459/almanac-mbt/compare/v0.3.0...v0.3.1>
 [0.3.0]: <https://github.com/connect0459/almanac-mbt/compare/v0.2.1...v0.3.0>
