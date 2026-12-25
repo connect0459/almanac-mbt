@@ -2,3 +2,8 @@ import {
   "connect0459/almanac/core",
   "connect0459/almanac/tz",
 }
+
+import {
+  "connect0459/almanac/cron",
+  "connect0459/almanac/format",
+} for "test"
