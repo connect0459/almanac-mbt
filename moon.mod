@@ -13,7 +13,7 @@ name = "connect0459/almanac"
 
 version = "0.4.1"
 
-readme = "README.mbt.md"
+readme = "README.md"
 
 repository = "https://github.com/connect0459/almanac-mbt"
 
